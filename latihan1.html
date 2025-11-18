@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Javascript Dasar</title>
+</head>
+<body>
+    <!-- Dalam latihan JavaScript ini saya belajar memahami variabel, tipe data, operator, 
+     serta cara input dan output sederhana menggunakan prompt, alert, dan document.write. 
+     Saya belajar bahwa variabel digunakan untuk menyimpan data, dan hasil dari prompt harus diubah menjadi Number agar
+      bisa dihitung. Awalnya saya sempat salah menulis sintaks seperti lupa tanda kutip dan tanda +, 
+      tapi setelah diperbaiki program berjalan dengan baik. Dari latihan ini saya 
+      jadi lebih paham bagaimana JavaScript bekerja 
+     untuk menerima data, memprosesnya, dan menampilkan
+      hasil di halaman web. -->
+    <script>
+        let nama = prompt("siapa nama mu?");
+        document.write("halo, nama saya " + nama + "<br>");
+
+        let umur = prompt("Berapa umur kamu?");
+        alert("umur saya " + umur + " tahun");
+
+        let angka1 = prompt("masukan angka pertama:");
+        let angka2 = prompt("masukan angka kedua:");
+
+        let hasil = Number(angka1) + Number(angka2);
+        document.write("hasil perjumlahan: " + hasil + "<br>");
+        alert("hasil perjumlahan: " + hasil);
+    </script>
+</body>
+</html>

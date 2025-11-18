@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale=1.0">
+    <title>Latihan percabangan javascript</title>
+</head>
+<body>
+    <script>
+        //program 1: menentukan nilai 
+       let nilai = parseInt(prompt("masukkan nilaimu:"));
+       if (nilai >= 70) {
+        alert("LULUS");
+       } else {
+        alert("BELUM LULUS");
+       }
+
+       //program 2
+      let usia = parseInt(prompt("masukan usiamu: "));
+      if (usia < 13) {
+        alert("anak-anak");
+      } else if (usia >= 13 && usia <= 17) {
+        alert("remaja");
+      } else {
+        alert("dewasa");
+      }
+// Refleksi:If digunakan untuk memeriksa kondisi pertama,
+//  sedangkan else if digunakan untuk memeriksa kondisi lain jika kondisi sebelumnya salah.Jika semua kondisi salah, 
+// maka blok else yang terakhir akan dijalankan (jika ada), atau program tidak menampilkan hasil apa pun bila tidak ada else.
+</html>
